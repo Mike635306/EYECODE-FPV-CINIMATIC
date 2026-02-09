@@ -4,9 +4,46 @@ width: 1000px;
 height: 900px;
 
 }
+#donlowd{
+align-items: center;
+justify-content:center ;
+padding: 2rem;
 
 
-
+}
+#art{
+    width: 150px;
+    height: 30px;
+    border-radius: 5px;
+    background: rgba(0, 238, 255, 0.200);
+    border: 1px solid greenyellow;
+ 
+}
+#arf{
+    width: 150px;
+    height: 30px;
+    border-radius: 5px;
+    background: rgba(0, 238, 255, 0.200);
+    border: 1px solid greenyellow;
+ 
+}
+#adda{
+    width: 150px;
+    height: 30px;
+    border-radius: 5px;
+    background: rgba(0, 238, 255, 0.200);
+    border: 1px solid greenyellow;
+ 
+}
+#adde{
+    color: white;
+    width: 150px;
+    height: 30px;
+    border-radius: 5px;
+    background: rgba(0, 238, 255, 0.200);
+    border: 1px solid greenyellow;
+ 
+}
 
 #add{
     padding: 1rem;
